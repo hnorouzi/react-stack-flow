@@ -1,0 +1,32 @@
+{
+  "name": "react-stack-flow",
+  "version": "1.0.0",
+  "description": "Simple animated page transitions for React apps",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "dependencies": {
+    "animation-trigger": "^1.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.3"
+  },
+  "keywords": ["react", "animation", "page-transition", "navigation", "stack"],
+  "author": "Hamidreza Norouzi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hnorouzi/stack-flow.git"
+  }
+}
